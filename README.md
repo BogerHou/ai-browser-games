@@ -1,36 +1,32 @@
 # AI Browser Games
 
-[![Orbital sculpture artwork for AI Browser Games.](assets/arcade-sculpture.webp)](https://aibrowsergames.net/)
+**AI-assisted finds. Browser favorites. Your next good game.**
 
-**Small games. Strange ideas. One more round.**
-
-[AI Browser Games](https://aibrowsergames.net/) is a curated collection of browser games made with AI or featuring AI during play. Find a game, check its controls and requirements, and start a round.
-
-## Play the originals
-
-Three games were created with AI-assisted development for this site. They run locally in your browser, with no AI model calls during gameplay, and support mobile and desktop play.
-
-| Game | Your next challenge |
-| --- | --- |
-| [Orbit Dodge](https://aibrowsergames.net/games/orbit-dodge/) | Switch between two orbits and slip past the barriers. |
-| [Circuit Link](https://aibrowsergames.net/games/circuit-link/) | Rotate the tiles to connect source A to destination B. |
-| [Word Weave](https://aibrowsergames.net/games/word-weave/) | Use six letters to find twelve selected English words. |
+[AI Browser Games](https://aibrowsergames.net/) is an independent directory of **100 browser games**, with creator credits, game instructions and source-backed information to help you choose what to play.
 
 ## Explore the collection
 
-The October 2026 collection includes **13 game listings**, with **five free games playable directly on the site without an account**. These comprise the three originals above plus licensed editions of **Neon Tower Defense** by John Dilig and **Gravity Maze** by Jack Le Hamster. The other eight listings link to their creators' websites.
+- [Browse all 100 games](https://aibrowsergames.net/games/) — search and filter by genre, input method, pace or player mode, and save favorites in your browser.
+- [Explore AI-assisted games](https://aibrowsergames.net/games/?ai=1) — four games have creator disclosures describing AI assistance during production.
+- [Read the guides](https://aibrowsergames.net/guides/) — learn about AI-assisted games, AI text adventures, browser ports and different ways to play.
 
-- [Play here](https://aibrowsergames.net/play-here/) — five hosted games, with device requirements on each listing.
-- [Browse all games](https://aibrowsergames.net/games/) — search the collection, filter by device and save favorites on your device.
-- [Read the guides](https://aibrowsergames.net/guides/) — understand AI-made games, AI-powered experiences and browser ports.
+The collection includes arcade, puzzle, strategy, card, word and other browser games. Device support and controls vary by game. Each listing shows the information we could verify and marks unknown requirements accordingly.
 
-**AI-made** means AI helped during development. **AI-powered** means an AI feature participates during gameplay. Listings explain the distinction and link to supporting sources. External games may have their own account, pricing and device requirements. See our [editorial policy](https://aibrowsergames.net/editorial-policy/) for how games are selected and labelled.
+## What the AI label means
+
+As of October 13, 2026, **four of the 100 games** have source-backed AI-assisted labels: [Snake King](https://aibrowsergames.net/games/snake-king/), [Ring Release](https://aibrowsergames.net/games/ring-release/), [Naipe Cimarron](https://aibrowsergames.net/games/naipe-cimarron/) and [Deep Space Deliveries](https://aibrowsergames.net/games/deep-space-deliveries/).
+
+An AI-assisted label means the creator describes using AI in artwork, code or another part of production. It does not mean a generative AI model runs during gameplay. The other games have no AI disclosure we have verified. Each labeled game links to its creator's source. See [how we check game information](https://aibrowsergames.net/editorial-policy/).
+
+## Playing on the site
+
+Choose a game, review its details and select **Play** to open its official iDev.Games player on the site. The player connects to the provider only when you choose to play. Games may have their own menus, ads, cookies or account requirements.
+
+AI Browser Games is independent of iDev.Games and the game developers. Games are provided through official third-party embeds; their implementation files are not hosted by this website. Games and artwork belong to their respective creators, with credits and original source links on each listing.
 
 ## About this repository
 
-This repository contains project information and promotional artwork. The website's application and original-game source code are maintained privately.
-
-The showcase grants no license to redistribute the website's original source code, branding or artwork. Third-party games belong to their respective creators. Neon Tower Defense and Gravity Maze are hosted under their MIT licenses, with attribution and license notices retained on the website; those licenses apply to the relevant third-party works, not to the entire AI Browser Games project. Other listed games are linked to their creators rather than redistributed.
+This public showcase contains project information and promotional artwork. The website's application source is maintained privately. This repository grants no license to redistribute the website's source code, branding, promotional artwork or third-party games.
 
 ## Contact
 
