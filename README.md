@@ -1,35 +1,47 @@
 # AI Browser Games
 
-**AI-assisted finds. Browser favorites. Your next good game.**
+![AI Browser Games](assets/social-card.jpg)
 
-[AI Browser Games](https://aibrowsergames.net/) is an independent directory of **100 browser games**, with creator credits, game instructions and source-backed information to help you choose what to play.
+**Real live-AI worlds & AI-built indie web games. Honest disclosures, zero downloads.**
 
-## Explore the collection
+[AI Browser Games](https://aibrowsergames.net/) is an independent curated directory of **48 verified AI browser games**—cleanly separating live runtime AI/ML experiences from indie browser games built with AI coding and art tools. Every listing cites its creator, model or dev stack, controls, device support, and public AI disclosure URL before you click Play.
 
-- [Browse all 100 games](https://aibrowsergames.net/games/) — search and filter by genre, input method, pace or player mode, and save favorites in your browser.
-- [Explore AI-assisted games](https://aibrowsergames.net/games/?ai=1) — four games have creator disclosures describing AI assistance during production.
-- [Read the guides](https://aibrowsergames.net/guides/) — learn about AI-assisted games, AI text adventures, browser ports and different ways to play.
+## Explore the Catalog
 
-The collection includes arcade, puzzle, strategy, card, word and other browser games. Device support and controls vary by game. Each listing shows the information we could verify and marks unknown requirements accordingly.
+- [Browse all 48 AI games](https://aibrowsergames.net/games/) — filter by **Live AI (16)**, **AI-Built (32)**, **Play Here (6)**, **Touch Ready**, and 7 balanced genres (`Action & Arcade`, `Word & Trivia`, `Sim & Sandbox`, `Puzzle & Logic`, `RPG & Adventure`, `Strategy & Card`, `Creative & Music`).
+- [AI-Built Standouts (32)](https://aibrowsergames.net/games/?type=ai-built) — indie web games created with Claude Code, Cursor, OpenAI Codex, Lovable, curated generative art, and autonomous AI coding agents.
+- [Live AI & Neural ML (16)](https://aibrowsergames.net/games/?type=runtime-ai) — games where an LLM, semantic embedding space, neural classifier, or Bayesian engine actively participates while you play.
+- [Instant Theater Play (6)](https://aibrowsergames.net/games/?here=1) — creator- and partner-authorized games playable inside a distraction-free Lights-Out Game Theater with zero preloading before you click Play.
 
-## What the AI label means
+## Featured Guides
 
-As of October 13, 2026, **four of the 100 games** have source-backed AI-assisted labels: [Snake King](https://aibrowsergames.net/games/snake-king/), [Ring Release](https://aibrowsergames.net/games/ring-release/), [Naipe Cimarron](https://aibrowsergames.net/games/naipe-cimarron/) and [Deep Space Deliveries](https://aibrowsergames.net/games/deep-space-deliveries/).
+- [Best browser games built with Claude Code, Cursor & Codex](https://aibrowsergames.net/guides/games-built-with-claude-and-cursor/)
+- [Best free AI word, semantic & trivia browser games (no login)](https://aibrowsergames.net/guides/free-ai-word-and-trivia-games/)
+- [AI-made vs. AI-powered games: what changes when you play?](https://aibrowsergames.net/guides/ai-made-vs-ai-powered-games/)
+- [Browse all 9 guides](https://aibrowsergames.net/guides/)
 
-An AI-assisted label means the creator describes using AI in artwork, code or another part of production. It does not mean a generative AI model runs during gameplay. The other games have no AI disclosure we have verified. Each labeled game links to its creator's source. See [how we check game information](https://aibrowsergames.net/editorial-policy/).
+## Editorial & Verification Standards
 
-## Playing on the site
+Every listed game must be genuinely playable in a browser today with verifiable AI involvement:
 
-Choose a game, review its details and select **Play** to open its official iDev.Games player on the site. The player connects to the provider only when you choose to play. Games may have their own menus, ads, cookies or account requirements.
+- **Source-backed disclosures**: Every page links to the creator's public repository, itch.io page, devlog, or disclosure statement under *How AI Is Used*.
+- **Separate verification stamps**: Listings clearly distinguish hands-on *Browser play checks* from *Source reviews*, and keep unconfirmed device or account details explicitly marked rather than guessed.
+- **Creator-first links**: Most titles open directly on the creator's official domain; in-page Theater embeds are strictly opt-in with written creator/partner permission.
 
-AI Browser Games is independent of iDev.Games and the game developers. Games are provided through official third-party embeds; their implementation files are not hosted by this website. Games and artwork belong to their respective creators, with credits and original source links on each listing.
+Read our full [Editorial Policy](https://aibrowsergames.net/editorial-policy/).
 
-## About this repository
+## Submit Your AI Browser Game
 
-This public showcase contains project information and promotional artwork. The website's application source is maintained privately. This repository grants no license to redistribute the website's source code, branding, promotional artwork or third-party games.
+Built a live-AI or AI-coded browser game? Submit it for free manual review at [aibrowsergames.net/submit/](https://aibrowsergames.net/submit/).
+
+Listed creators can also grab an optional `224×54` hosted SVG badge (dark or light theme) at [aibrowsergames.net/submit/#badge](https://aibrowsergames.net/submit/#badge).
+
+## About This Repository
+
+This public showcase contains project information and promotional artwork only. The website's application source is maintained privately. All listed games and game artwork remain copyright of their respective creators.
 
 ## Contact
 
-Questions, corrections or creator inquiries: [contact@aibrowsergames.net](mailto:contact@aibrowsergames.net).
+Submissions, corrections, or creator inquiries: [contact@aibrowsergames.net](mailto:contact@aibrowsergames.net).
 
-[Visit the website](https://aibrowsergames.net/) · [About](https://aibrowsergames.net/about/) · [Privacy](https://aibrowsergames.net/privacy/)
+[Visit aibrowsergames.net](https://aibrowsergames.net/) · [All Games](https://aibrowsergames.net/games/) · [Submit a Game](https://aibrowsergames.net/submit/) · [Editorial Policy](https://aibrowsergames.net/editorial-policy/)
